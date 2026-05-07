@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated worksheets — outputs of math_homework.py.
+# Custom --output names are NOT ignored, so use `git add -f` for any you want to keep.
+worksheet_*.md
+worksheet_*.pdf
+sample_*.md
+sample_*.pdf
