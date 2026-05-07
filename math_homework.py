@@ -204,7 +204,7 @@ class ProblemFlowable(Flowable):
         problem: Problem,
         font_name: str = FONT_BOLD,
         font_size: int = 24,
-        circle_radius: float = 13,
+        circle_radius: float = 20,
     ):
         super().__init__()
         self.problem = problem
